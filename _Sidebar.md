@@ -1,5 +1,5 @@
 ***
-### [Home](https://github.com/overture-stack/<insert-repo>/wiki/Home)
+### [Home](https://github.com/overture-stack/.github/wiki/Home)
 ***
 ### [Project Overview](https://github.com/overture-stack/.github/wiki/Project-Overview)
 ### [Getting Started](https://github.com/overture-stack/.github/wiki/Getting-Started)
