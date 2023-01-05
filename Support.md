@@ -1,7 +1,7 @@
 ## Getting help
 
-- Check out our [FAQs](https://github.com/overture-stack/ego/wiki/FAQs): Our FAQs section covers the most common questions users have about the software
-- Check out our [troubleshooting](https://github.com/overture-stack/ego/wiki/troubleshooting) page: Our troubleshooting page provides steps for diagnosing and resolving common issues users may encounter when using the software
+- Check out our [FAQs](https://github.com/overture-stack/<insert-repo>/wiki/FAQs): Our FAQs section covers the most common questions users have about the software
+- Check out our [troubleshooting](https://github.com/overture-stack/<insert-repo>/wiki/troubleshooting) page: Our troubleshooting page provides steps for diagnosing and resolving common issues users may encounter when using the software
 
 ## Contacting support
 
