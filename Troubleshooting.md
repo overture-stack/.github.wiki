@@ -1,6 +1,6 @@
-## Troubleshooting common issues in [x] 
+## Troubleshooting common issues in <insert-repo>
 
-Welcome to the troubleshooting guide for [x]. This guide will provide steps for diagnosing and resolving common issues that developers may encounter when using [x]. 
+Welcome to the troubleshooting guide for <insert-repo>. This guide will provide steps for diagnosing and resolving common issues developers may encounter when using <insert-repo>. 
 
 ## Common issues
 
