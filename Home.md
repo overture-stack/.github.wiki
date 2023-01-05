@@ -4,6 +4,8 @@ Welcome to the <base> developer documentation wiki. Below is a general template 
 
 ## Table of Contents:
 
+*Edit the URL when copying and pasting into new repositories*
+
 - [Home](https://github.com/overture-stack/.github/wiki/Home)
 - [Project Overview](https://github.com/overture-stack/.github/wiki/Project-Overview)
 - [Getting Started](https://github.com/overture-stack/.github/wiki/Getting-Started)
