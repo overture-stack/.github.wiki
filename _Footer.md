@@ -1,1 +1,1 @@
-*Are we missing anything? Found a typo?* ***[Let us know!](https://github.com/overture-stack/<insert-repo>/issues)***
+*Are we missing anything? Found a typo?* ***[Let us know!](https://github.com/overture-stack/.github/issues)***
