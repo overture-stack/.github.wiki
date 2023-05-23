@@ -1,11 +1,13 @@
-## Installation
+## Setting up the Development Environment
 
-Provide a step-by-step guide for setting up the development environment and installing any necessary tools or libraries
+Provide a step-by-step guide for setting up the development environment and installing necessary tools or libraries.
 
 ## Usage
 
-Include examples of how to use the product or API, including code samples and explanations of the outputs or results
+Include examples of how to use the product or API (links to swagger, make targets, etc..)
 
 ## Additional links
 
-- For more information, see our [API documentation](https://github.com/overture-stack/<insert-repo>/wiki/API-Documentation)
+- swagger
+- storybook
+- etc. etc. 
