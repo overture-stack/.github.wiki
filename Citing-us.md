@@ -1,19 +1,5 @@
-The Overture team is part of Ontario's Institute for Cancer Research (OICR), a collaborative, not-for-profit research institute. If you are using our software in your research or work, it's important to cite us properly in your writing.
+If you use Overture software in your projects, please acknowledge us by citing us in your code, web pages, reports, or publications. Please also inform us of the citation at [contact@overture.bio](mailto:contact@overture.bio) or through our [slack channel](http://slack.overture.bio/)
 
-## Examples
+### Citation Guideline
 
-Here are some examples of how to cite Overture services in different contexts:
-
-- Research paper:
- - APA:
- - MLA:
- - Chicago:
-- Conference Presentation
- - APA:
- - MLA:
- - Chicago:
-- Online article
- - APA:
- - MLA:
- - Chicago:
-
+> ***The research presented here uses Overture software components (www.overture.bio). Overture is an open-source data management software ecosystem developed by the Ontario Institute for Cancer Research (https://oicr.on.ca/).***
