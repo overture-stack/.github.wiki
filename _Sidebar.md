@@ -14,5 +14,5 @@
 ### [Glossary](https://github.com/overture-stack/.github/wiki/Glossary)
 ### [Citing Us](https://github.com/overture-stack/.github/wiki/Citing-us)
 ***
-### [Documentation Guidelines](https://github.com/overture-stack/.github/wiki/Documentation-Style-Guide)
+### [Documentation Style Guide](https://github.com/overture-stack/.github/wiki/Documentation-Style-Guide)
 ***
