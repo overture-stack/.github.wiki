@@ -1,4 +1,4 @@
-*Here is a general outline for how you could structure the API documentation page*
+*Here is a general outline for how you could structure the API documentation page however, most of our services will be documented using swagger*
 
 ## Brief overview
 
